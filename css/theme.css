@@ -1,0 +1,412 @@
+/* Jiayang theme — v2 "traditional stone carving + stainless steel".
+   The :root block below is the approved v2 prototype, copied verbatim.
+   A second :root maps the previous inner-page tokens onto this palette
+   so product, quote and other pages keep their layouts and inherit
+   marble, ink, vermilion and the serif/sans families.
+   Inner spacing uses --u-* so it does not collide with v2 --s-1 … --s-6.
+*/
+:root{
+  /* stone / ink */
+  --marble:#F3EFE7; --marble-deep:#E6DFD1; --marble-edge:#D6CDBB;
+  --ink:#1B1916; --ink-2:#5A5448; --ink-3:#8A8374;
+  --vermilion:#C23B22; --vermilion-deep:#9E2A16;
+  /* steel */
+  --steel-50:#F1F3F5; --steel-100:#E3E6E9; --steel-200:#CDD2D7; --steel-300:#AAB1B8; --steel-500:#6C747C;
+  --steel-700:#3A4046; --steel-800:#262B30; --steel-900:#181B1F; --steel-ink:#12151A;
+  --chrome:linear-gradient(100deg,#8e969e 0%,#f5f7f9 22%,#aab2ba 38%,#ffffff 52%,#9aa2aa 70%,#e9edf0 86%,#8e969e 100%);
+  --line-stone:rgba(27,25,22,.24); --line-steel:rgba(255,255,255,.22); --line-steel-dk:rgba(24,27,31,.28);
+  /* type */
+  --f-serif:"Cormorant Garamond","Noto Serif SC","Songti SC",serif;
+  --f-cjk-serif:"Noto Serif SC","Songti SC","Noto Serif CJK SC",serif;
+  --f-sans:"Geist","Noto Sans SC","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;
+  --f-mono:"Geist Mono","Noto Sans Mono CJK SC",ui-monospace,monospace;
+  --fs-hero:clamp(46px,6.6vw,100px); --fs-h2:clamp(38px,4.8vw,72px); --fs-h3:clamp(26px,2.3vw,34px);
+  --fs-lede:clamp(18px,1.5vw,22px); --fs-body:16px; --fs-small:13px;
+  /* space */
+  --nav-h:64px; --maxw:1312px; --gutter:clamp(20px,4vw,56px);
+  --s-1:6px; --s-2:12px; --s-3:20px; --s-4:32px; --s-5:48px; --s-6:72px; --section-y:clamp(80px,10vw,150px);
+  --r-card:2px; --r-pill:999px;
+  --ease:cubic-bezier(.2,.7,.1,1);
+  /* textures (inline SVG noise) */
+  --grain-stone:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><filter id='n' x='0' y='0' width='100%' height='100%'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .16  0 0 0 0 .14  0 0 0 0 .1  0 0 0 .6 -.19'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  --vein-stone:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='900' height='900'><filter id='v' x='0' y='0' width='100%' height='100%'><feTurbulence type='fractalNoise' baseFrequency='.004 .009' numOctaves='5' seed='7' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .3  0 0 0 0 .22  0 0 0 .55 -.2'/></filter><rect width='100%' height='100%' filter='url(%23v)'/></svg>");
+  --brush-light:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><filter id='b' x='0' y='0' width='100%' height='100%'><feTurbulence type='fractalNoise' baseFrequency='.003 .7' numOctaves='2' seed='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .1  0 0 0 0 .13  0 0 0 0 .16  0 0 0 .6 -.22'/></filter><rect width='100%' height='100%' filter='url(%23b)'/></svg>");
+  --brush-dark:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><filter id='b' x='0' y='0' width='100%' height='100%'><feTurbulence type='fractalNoise' baseFrequency='.003 .7' numOctaves='2' seed='5' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .9  0 0 0 0 .93  0 0 0 0 .96  0 0 0 .5 -.2'/></filter><rect width='100%' height='100%' filter='url(%23b)'/></svg>");
+}
+html[lang=zh],html[lang=zh-Hans]{--f-serif:"Noto Serif SC","Songti SC","Noto Serif CJK SC","Cormorant Garamond",serif}
+:root { /* inner-page aliases: previous layout scale, now pointed at the v2 palette */
+  /* ---------- color ---------- */
+  --color-bg: #ffffff;
+  --color-bg-muted: #f5f5f7;
+  --color-ink: #1d1d1f;
+  --color-ink-soft: #424245;
+  --color-black: #000000;
+  --color-white: #ffffff;
+  --color-on-dark: #f5f5f7;
+  --color-mute: #6e6e73;
+  --color-mute-dark: #a1a1a6;
+  --color-line: #d2d2d7;
+  --color-line-dark: #333333;
+  --color-spec-line: #424245;
+  --color-mobile-rule: #eeeeee;
+  --color-accent: #2f6b5c;
+  --color-accent-hover: #255548;
+  --color-accent-soft: #8fc2b1;
+  --color-focus: #8fc2b1;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-hover: #1fb858;
+  --color-whatsapp-ink: #05260f;
+  --color-placeholder: #8e8e93;
+  --color-placeholder-light: #86868b;
+  --color-draft-border: #48484a;
+  --color-draft-border-light: #c7c7cc;
+  --color-drop-border: #aeaeb2;
+  --color-step: #1c1c1e;
+  --color-hero-lede: #e5e5ea;
+  --color-story-copy: #d2d2d7;
+  --color-btn-on-dark: #ffffff;
+  --color-btn-on-dark-ink: #000000;
+  --color-btn-on-dark-hover: #e8e8ed;
+  --color-success-bg: #e7f3ee;
+  --color-success-ink: #1d3b32;
+  --color-photo-fallback: #1c1c1e;
+  --color-nav: rgba(255, 255, 255, 0.72);
+  --color-nav-scrolled: rgba(255, 255, 255, 0.82);
+  --color-nav-border: rgba(0, 0, 0, 0.08);
+  --color-link: rgba(29, 29, 31, 0.8);
+  --color-lang-track: rgba(0, 0, 0, 0.06);
+  --color-menu: rgba(255, 255, 255, 0.96);
+  --color-subnav: rgba(245, 245, 247, 0.8);
+  --color-subnav-border: rgba(0, 0, 0, 0.06);
+  --color-dot: rgba(255, 255, 255, 0.35);
+  --color-dot-on: #ffffff;
+  --color-burger: #000000;
+  --color-scrim: rgba(0, 0, 0, 0.35);
+
+  /* ---------- gradients, textures, backgrounds ---------- */
+  --bg-page: none;
+  --bg-dark: none;
+  --bg-hero: none;
+  --texture-page: none;
+  --texture-dark: none;
+  --texture-hero: none;
+  --texture-photo: none;
+  --texture-size: auto;
+  --texture-repeat: no-repeat;
+  --grad-photo-dark: radial-gradient(120% 90% at 50% 0%, #3a3a3d 0%, #1c1c1e 60%, #101012 100%);
+  --grad-photo-light: radial-gradient(120% 90% at 50% 0%, #ffffff 0%, #e8e8ed 70%, #dcdce1 100%);
+  --grad-pending-dark: radial-gradient(90% 70% at 50% 100%, rgba(47, 107, 92, 0.45), transparent 58%), radial-gradient(120% 90% at 50% 0%, #3a3a3d 0%, #1c1c1e 55%, #101012 100%);
+  --grad-pending-light: radial-gradient(90% 70% at 50% 100%, rgba(47, 107, 92, 0.22), transparent 55%), radial-gradient(120% 90% at 50% 0%, #ffffff 0%, #ececef 62%, #e1e1e6 100%);
+  --grad-story-scrim: linear-gradient(90deg, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 0.35) 55%, rgba(0, 0, 0, 0) 100%);
+
+  /* ---------- type ---------- */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+  --font-zh: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-serif: var(--font-sans);
+  --font-heading: var(--font-sans);
+  --font-body: var(--font-sans);
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --leading-body: 1.47;
+  --leading-heading: 1.04;
+  --leading-lede: 1.2;
+  --leading-tile: 1.19;
+  --leading-step: 1.4;
+  --leading-caption: 1.4;
+  --leading-ui: 1.2;
+  --leading-tight: 1.15;
+  --leading-copy: 1.5;
+  --leading-note: 1.45;
+  --leading-flag: 1.3;
+  --leading-buy: 1.35;
+  --leading-seg: 1.25;
+  --tracking-body: -0.011em;
+  --tracking-heading: -0.035em;
+  --tracking-brand: -0.02em;
+  --tracking-lede: -0.02em;
+  --tracking-tile: -0.01em;
+  --tracking-fact: -0.03em;
+  --tracking-card: -0.03em;
+  --tracking-eyebrow: 0.004em;
+  --tracking-zh: 0;
+  --text-2xs: 11px;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-md: 14px;
+  --text-base: 17px;
+  --text-base-mobile: 16px;
+  --text-lg: 19px;
+  --text-xl: 21px;
+  --text-2xl: 28px;
+  --text-brand: 17px;
+  --text-brand-scrolled: 15px;
+  --text-nav: 13px;
+  --text-nav-mobile: 17px;
+  --text-button: 17px;
+  --text-button-sm: 13px;
+  --text-button-card: 15px;
+  --text-chip: 14px;
+  --text-h1: clamp(46px, 7.2vw, 92px);
+  --text-h1-hero: clamp(44px, 5.4vw, 80px);
+  --text-h1-buy: clamp(34px, 3.6vw, 48px);
+  --text-h2: clamp(36px, 5.2vw, 64px);
+  --text-h3: clamp(26px, 3vw, 40px);
+  --text-tile: clamp(30px, 3.4vw, 44px);
+  --text-tile-wide: clamp(36px, 4.6vw, 60px);
+  --text-tile-mobile: 19px;
+  --text-lede: clamp(19px, 2.2vw, 28px);
+  --text-step-story: clamp(40px, 5.6vw, 76px);
+  --text-step-story-copy: clamp(18px, 1.8vw, 24px);
+  --text-panel: clamp(28px, 3vw, 40px);
+  --text-card-title: 28px;
+  --text-project: 21px;
+  --text-pg: 22px;
+  --text-fact: 28px;
+  --text-step: 28px;
+  --text-side: 28px;
+  --text-step-sm: 26px;
+
+  /* ---------- spacing scale (4px steps, named by pixel so a theme can rescale) ---------- */
+  --u-0: 0px;
+  --u-2: 2px;
+  --u-3: 3px;
+  --u-4: 4px;
+  --u-6: 6px;
+  --u-8: 8px;
+  --u-10: 10px;
+  --u-11: 11px;
+  --u-12: 12px;
+  --u-13: 13px;
+  --u-14: 14px;
+  --u-15: 15px;
+  --u-16: 16px;
+  --u-18: 18px;
+  --u-20: 20px;
+  --u-22: 22px;
+  --u-24: 24px;
+  --u-26: 26px;
+  --u-28: 28px;
+  --u-30: 30px;
+  --u-32: 32px;
+  --u-34: 34px;
+  --u-36: 36px;
+  --u-38: 38px;
+  --u-40: 40px;
+  --u-44: 44px;
+  --u-48: 48px;
+  --u-56: 56px;
+  --u-64: 64px;
+  --u-70: 70px;
+  --u-72: 72px;
+  --u-80: 80px;
+  --u-84: 84px;
+  --u-90: 90px;
+  --u-96: 96px;
+  --u-100: 100px;
+  --u-120: 120px;
+  --u-140: 140px;
+  --pad-wrap: var(--u-24);
+  --pad-nav-x: var(--u-22);
+  --pad-button-y: var(--u-11);
+  --pad-button-x: var(--u-22);
+  --pad-button-sm-y: var(--u-6);
+  --pad-button-sm-x: var(--u-14);
+  --pad-band: var(--u-120);
+  --pad-band-mobile: var(--u-80);
+  --pad-statement-top: var(--u-140);
+  --pad-statement-bottom: var(--u-120);
+  --pad-statement-top-m: var(--u-90);
+  --pad-statement-bottom-m: var(--u-70);
+  --pad-cta: var(--u-140);
+  --pad-cta-mobile: var(--u-90);
+  --pad-pagehead-top: var(--u-84);
+  --pad-pagehead-bottom: var(--u-56);
+  --pad-hero-y: var(--u-80);
+  --pad-hero-x: var(--u-48);
+  --pad-hero-mobile-top: var(--u-56);
+  --pad-hero-mobile-x: var(--u-22);
+  --pad-hero-mobile-bottom: var(--u-36);
+  --pad-about: var(--u-96) var(--u-64);
+  --pad-about-mobile: var(--u-64) var(--u-28);
+  --pad-form: var(--u-44);
+  --pad-form-mobile: var(--u-26);
+  --pad-side: var(--u-36);
+  --pad-panel: var(--u-48) var(--u-36);
+  --pad-panel-mobile: var(--u-32) var(--u-20);
+  --pad-card-top: var(--u-40);
+  --pad-card-x: var(--u-20);
+  --pad-step: var(--u-30) var(--u-26) var(--u-34);
+  --pad-tile-top: var(--u-56);
+  --pad-tile-x: var(--u-24);
+  --pad-tile-top-m: var(--u-44);
+  --gap-nav: var(--u-28);
+  --gap-nav-tight: var(--u-16);
+  --gap-nav-mobile: var(--u-10);
+  --gap-links: var(--u-26);
+  --gap-button: var(--u-14);
+  --gap-button-inner: var(--u-6);
+  --gap-tiles: var(--u-12);
+  --gap-facts: var(--u-24);
+  --gap-steps: var(--u-20);
+  --gap-form: var(--u-20) var(--u-16);
+  --gap-contacts: var(--u-40);
+  --gap-footer: var(--u-40);
+
+  /* ---------- layout sizes that themes may loosen ---------- */
+  --wrap: 1200px;
+  --wrap-nav: 1320px;
+  --wrap-prose: 760px;
+  --wrap-statement: 900px;
+  --wrap-facts: 960px;
+  --wrap-lede: 720px;
+  --wrap-cta: 560px;
+  --wrap-spec: 820px;
+  --wrap-panel: 820px;
+  --wrap-quote: 1100px;
+  --wrap-split: 1100px;
+  --wrap-grid: 1440px;
+  /* --nav-h stays the v2 value, 64px */
+  --hero-min-h: 820px;
+  --tile-min-h: 640px;
+  --tile-wide-min-h: 760px;
+  --about-photo-min-h: 560px;
+  --about-photo-min-h-m: 380px;
+  --step-min-h: 260px;
+  --step-min-h-m: 200px;
+  --story-h: 440vh;
+  --story-steps-h: 260px;
+  --story-steps-h-m: 300px;
+  --story-frame-h: 860px;
+  --buy-offset: var(--u-84);
+  --proj-card: 520px;
+  --caption-max: 320px;
+  --pending-max: 280px;
+  --about-copy: 480px;
+  --footer-copy: 460px;
+  --logo-height: 32px;
+  --logo-width: auto;
+  --logo-about-height: 72px;
+  --logo-about-width: 220px;
+  --qr-size: 148px;
+  --col-label: 200px;
+  --col-unit: 90px;
+  --story-bottom: 14vh;
+  --story-bottom-m: 10vh;
+  --story-copy-w: 560px;
+  --story-copy-max: 86vw;
+  --story-shot-top: 42%;
+  --ratio-hero-mobile: 4 / 5;
+  --scale-photo-in: 1.1;
+  --scale-photo-hover: 1.045;
+  --scale-about: 1.06;
+  --scale-hero-img: 1.08;
+  --scale-story: 1.02;
+  --story-zoom: 0.3;
+  --story-shift-x: -3%;
+  --story-shift-y: -4%;
+  --story-origin: 60% 55%;
+  --duration-zoom: 0.9s;
+  --field-min-h: 130px;
+  --focus-offset: var(--u-3);
+  --burger-size: 32px;
+  --burger-bar-w: 16px;
+  --burger-bar-h: 1.5px;
+  --dot: 6px;
+  --dot-on: 28px;
+  --rise: 32px;
+  --rise-child: 34px;
+  --press-scale: 0.97;
+
+  /* ---------- radius ---------- */
+  --radius-xs: 6px;
+  --radius-sm: 12px;
+  --radius-md: 14px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-2xl: 28px;
+  --radius-pill: 99px;
+  --radius-hero: 28px;
+  --radius-logo: 0px;
+  --radius-dot: 9px;
+
+  /* ---------- border ---------- */
+  --border-width: 1px;
+  --border-width-strong: 2px;
+  --border-width-dashed: 1.5px;
+  --border-style: solid;
+  --border-style-dashed: dashed;
+  --border-style-none: none;
+
+  /* ---------- shadow ---------- */
+  --shadow-none: none;
+  --shadow-lang: 0 1px 3px rgba(0, 0, 0, 0.15);
+  --shadow-card: 0 24px 50px -20px rgba(0, 0, 0, 0.35);
+  --shadow-project: 0 30px 60px -24px rgba(0, 0, 0, 0.45);
+  --shadow-focus: 0 0 0 4px rgba(47, 107, 92, 0.15);
+
+  /* ---------- logo slot (one file: images/logo.png) ---------- */
+  --logo-image: url("../images/logo.png");
+  --logo-display: none;
+  --logo-about-display: block;
+  --logo-fit: contain;
+  --logo-position: left center;
+  --logo-filter: none;
+
+  /* ---------- image crop / fit ---------- */
+  --fit-cover: cover;
+  --fit-contain: contain;
+  --pos-center: center center;
+  --pos-story: center 42%;
+  --pos-high: center 30%;
+  --pos-left: left center;
+  --pos-hero: 50% 50%;
+
+  /* ---------- motion ---------- */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --duration-fast: 0.2s;
+  --duration-ui: 0.25s;
+  --duration-swap: 0.22s;
+  --duration-nav: 0.35s;
+  --duration-hover: 0.5s;
+  --duration-in: 1s;
+  --duration-photo: 1.6s;
+  --duration-about: 1.8s;
+  --duration-press: 0.35s;
+  --duration-step: 0.7s;
+  --duration-step-out: 0.3s;
+  --duration-dot: 0.5s;
+  --duration-none: 0.01ms;
+  --blur-swap: 4px;
+  --blur-nav: 20px;
+  --nav-saturate: 180%;
+  --delay-2: 0.1s;
+  --delay-3: 0.2s;
+  --delay-4: 0.3s;
+  --delay-5: 0.4s;
+  --delay-step: 0.25s;
+  --opacity-flag: 0.8;
+  --opacity-dash: 0.25;
+  --hero-parallax: -7%;
+
+  --color-bg: var(--marble);
+  --color-bg-muted: var(--marble-deep);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-2);
+  --color-black: var(--ink);
+  --color-white: #ffffff;
+  --color-on-dark: var(--marble);
+  --color-mute: var(--ink-2);
+  --color-mute-dark: var(--ink-3);
+  --color-line: var(--marble-edge);
+  --color-accent: var(--vermilion);
+  --color-accent-hover: var(--vermilion-deep);
+  --color-accent-soft: var(--vermilion);
+  --color-focus: var(--vermilion);
+  --font-heading: var(--f-serif);
+  --font-body: var(--f-sans);
+  --font-sans: var(--f-sans);
+  --font-zh: "Noto Sans SC","PingFang SC",sans-serif;
+  --font-serif: var(--f-serif);
+
+}

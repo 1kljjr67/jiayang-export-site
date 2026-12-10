@@ -1,0 +1,613 @@
+file_name,page,position,width_px,height_px,recommended_px,aspect_ratio,object_fit,object_position,notes
+category-monuments-standin.jpg,index.html,"Hero, left stone arch",600,800,1600x1200,3/2,cover,center center,TODO stand-in. The Chinese site has no monument photograph. Closest existing work (Ningdu figure). Replace this file.
+category-monuments-standin.webp,index.html,"Hero, left stone arch (webp)",600,800,1600x1200,3/2,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+hero-stainless-teardrop.jpg,index.html,"Hero, right stainless steel",600,800,1800x2400,3/2,cover,center center,"Home hero, right panel. Same source photo as the Jiande teardrop case."
+hero-stainless-teardrop.webp,index.html,"Hero, right stainless steel (webp)",600,800,1800x2400,3/2,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+category-garden-phoenix.jpg,index.html,Garden and landscape card,600,800,1600x1200,4/3,cover,center center,Home and garden category image.
+category-garden-phoenix.webp,index.html,Garden and landscape card (webp),600,800,1600x1200,4/3,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-ningdu-02.jpg,index.html,"Monuments card (closest existing work, stand-in)",600,800,1200x1500,4/5,cover,center center,Project gallery ningdu. Watermarked source 61029994.
+project-ningdu-02.webp,index.html,"Monuments card (closest existing work, stand-in) (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-baotou-01.jpg,index.html,Architectural stone card,600,800,1200x1500,4/5,cover,center center,Project gallery baotou. Watermarked source 61030025.
+project-baotou-01.webp,index.html,Architectural stone card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-01.jpg,index.html,Religious and figure card,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029957.
+project-chamdo-01.webp,index.html,Religious and figure card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+category-steel-ribbon.jpg,index.html,Stainless steel card,600,800,1600x1200,4/3,cover,center center,Home and stainless-steel category image.
+category-steel-ribbon.webp,index.html,Stainless steel card (webp),600,800,1600x1200,4/3,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+category-signage-pylon.jpg,index.html,Signage card,600,800,1600x1200,4/3,cover,center 30%,Home and signage category image.
+category-signage-pylon.webp,index.html,Signage card (webp),600,800,1600x1200,4/3,cover,center 30%,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+about-workshop-frame.jpg,index.html,"Story 1, steel framework",600,800,1600x2000,4/5,cover,center center,"About page, process photo."
+about-workshop-frame.webp,index.html,"Story 1, steel framework (webp)",600,800,1600x2000,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+about-fitup-teardrop.jpg,index.html,"Story 2, fabrication",600,800,1600x2000,4/5,cover,center center,"About page, process photo."
+about-fitup-teardrop.webp,index.html,"Story 2, fabrication (webp)",600,800,1600x2000,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+story-workshop.jpg,index.html,"Story 3, shaping steel",600,800,2400x1600,3/2,cover,center 42%,Home scroll-story background. Portrait original will be cropped by object-fit.
+story-workshop.webp,index.html,"Story 3, shaping steel (webp)",600,800,2400x1600,3/2,cover,center 42%,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xiyu-01.jpg,index.html,"Story 4, installed on site",600,800,1200x1500,4/5,cover,center center,Project gallery xiyu. Watermarked source 61030021.
+project-xiyu-01.webp,index.html,"Story 4, installed on site (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+home-project-xishui.jpg,index.html,Project accordion 01,600,800,1200x1500,4/5,cover,center center,Home project strip. Independent copy of the Xishui cover.
+home-project-xishui.webp,index.html,Project accordion 01 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+home-project-nantong.jpg,index.html,Project accordion 02,600,800,1200x1500,4/5,cover,center center,Home project strip.
+home-project-nantong.webp,index.html,Project accordion 02 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+home-project-sanya.jpg,index.html,Project accordion 03,600,800,1200x1500,4/5,cover,center center,Home project strip.
+home-project-sanya.webp,index.html,Project accordion 03 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+home-project-pylon.jpg,index.html,Project accordion 04,600,800,1200x1500,4/5,cover,center center,Home project strip.
+home-project-pylon.webp,index.html,Project accordion 04 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+home-project-jiande.jpg,index.html,Project accordion 05,600,800,1200x1500,4/5,cover,center center,Home project strip.
+home-project-jiande.webp,index.html,Project accordion 05 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+home-project-suzhou.jpg,index.html,Project accordion 06,600,800,1200x1500,4/5,cover,center center,Home project strip.
+home-project-suzhou.webp,index.html,Project accordion 06 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-ningdu-03.jpg,index.html,About photograph,600,800,1200x1500,4/5,cover,center center,Project gallery ningdu. Watermarked source 61029995.
+project-ningdu-03.webp,index.html,About photograph (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,products.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,products.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+category-monuments-standin.jpg,products.html,Monument photograph to follow card,600,800,1600x1200,4/3,cover,center center,TODO stand-in. The Chinese site has no monument photograph. Closest existing work (Ningdu figure). Replace this file.
+category-monuments-standin.webp,products.html,Monument photograph to follow card (webp),600,800,1600x1200,4/3,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-phoenix.jpg,products.html,Fiberglass phoenix card,600,800,1600x1600,1/1,cover,center center,Product page. Same source as the garden category image; separate file.
+product-phoenix.webp,products.html,Fiberglass phoenix card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,products.html,"Fiberglass figure, blue card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,products.html,"Fiberglass figure, blue card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-01.jpg,products.html,Tibetan Buddhist Eight Auspicious Symbols card,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029957.
+project-chamdo-01.webp,products.html,Tibetan Buddhist Eight Auspicious Symbols card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,products.html,"Ring sculpture, Sanya card",600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,products.html,"Ring sculpture, Sanya card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-pegasus.jpg,products.html,Fiberglass pegasus card,600,800,1600x1600,1/1,cover,center center,Product page. Catalogue item titled 玻璃钢雕塑 on the Chinese site.
+product-pegasus.webp,products.html,Fiberglass pegasus card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-01.jpg,products.html,Landmark pylon card,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029991.
+project-pylon-01.webp,products.html,Landmark pylon card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-ningdu-02.jpg,products.html,Statue by the water card,600,800,1200x1500,4/5,cover,center center,Project gallery ningdu. Watermarked source 61029994.
+project-ningdu-02.webp,products.html,Statue by the water card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-02.jpg,products.html,"Abstract metal sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030009.
+project-jiande-ribbon-02.webp,products.html,"Abstract metal sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xishui-01.jpg,products.html,"Horse group, Xishui County card",600,800,1200x1500,4/5,cover,center center,Project gallery xishui. Watermarked source 61030006.
+project-xishui-01.webp,products.html,"Horse group, Xishui County card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-yantai-01.jpg,products.html,"Anchor sculpture, Yantai card",600,800,1200x1500,4/5,cover,center center,Project gallery yantai. Watermarked source 61029978.
+project-yantai-01.webp,products.html,"Anchor sculpture, Yantai card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-baotou-01.jpg,products.html,White stone with red discs card,600,800,1200x1500,4/5,cover,center center,Project gallery baotou. Watermarked source 61030025.
+project-baotou-01.webp,products.html,White stone with red discs card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-burger.jpg,products.html,Fiberglass hamburger card,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-burger.webp,products.html,Fiberglass hamburger card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-pair.jpg,products.html,"Fiberglass figures, a pair card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-pair.webp,products.html,"Fiberglass figures, a pair card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-suzhou-03.jpg,products.html,"Tree-form steel frame, Suzhou card",600,800,1200x1500,4/5,cover,center center,Project gallery suzhou. Watermarked source 61029973.
+project-suzhou-03.webp,products.html,"Tree-form steel frame, Suzhou card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xiyu-01.jpg,products.html,"Village entrance sculpture, Xiyu card",600,800,1200x1500,4/5,cover,center center,Project gallery xiyu. Watermarked source 61030021.
+project-xiyu-01.webp,products.html,"Village entrance sculpture, Xiyu card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-koi.jpg,products.html,Fiberglass koi card,600,800,1600x1600,1/1,cover,center center,"Catalogue item titled only 玻璃钢雕塑. Descriptive name, not an official model name."
+product-frp-koi.webp,products.html,Fiberglass koi card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-nantong-01.jpg,products.html,"Highway interchange, Nantong card",600,800,1200x1500,4/5,cover,center center,Project gallery nantong. Watermarked source 61029998.
+project-nantong-01.webp,products.html,"Highway interchange, Nantong card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-teal.jpg,products.html,"Fiberglass figure, teal card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-teal.webp,products.html,"Fiberglass figure, teal card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-noodles.jpg,products.html,Fiberglass noodle bowl card,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-noodles.webp,products.html,Fiberglass noodle bowl card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-deer.jpg,products.html,Fiberglass deer card,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-deer.webp,products.html,Fiberglass deer card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-sheep.jpg,products.html,Fiberglass sheep card,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-sheep.webp,products.html,Fiberglass sheep card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-cow.jpg,products.html,Fiberglass cow card,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-cow.webp,products.html,Fiberglass cow card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-goldfish.jpg,products.html,Fiberglass goldfish card,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-goldfish.webp,products.html,Fiberglass goldfish card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-huimin-01.jpg,products.html,Engraved scroll sign card,600,800,1200x1500,4/5,cover,center center,Project gallery huimin. Watermarked source 61030018.
+project-huimin-01.webp,products.html,Engraved scroll sign card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+hero-stainless-teardrop.jpg,products.html,"Products header, stainless steel",600,800,1800x2400,3/4,cover,center center,"Home hero, right panel. Same source photo as the Jiande teardrop case."
+hero-stainless-teardrop.webp,products.html,"Products header, stainless steel (webp)",600,800,1800x2400,3/4,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-steel-teardrop.html,Thumbnail 1,600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-steel-teardrop.html,Thumbnail 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-steel-teardrop.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-steel-teardrop.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-02.jpg,product-steel-teardrop.html,Thumbnail 2,600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030011.
+project-jiande-teardrop-02.webp,product-steel-teardrop.html,Thumbnail 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-02.jpg,product-steel-teardrop.html,Gallery 2,600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030011.
+project-jiande-teardrop-02.webp,product-steel-teardrop.html,Gallery 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-steel-teardrop.html,"Fiberglass figure, blue card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-steel-teardrop.html,"Fiberglass figure, blue card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,product-steel-teardrop.html,"Ring sculpture, Sanya card",600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,product-steel-teardrop.html,"Ring sculpture, Sanya card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-02.jpg,product-steel-teardrop.html,"Abstract metal sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030009.
+project-jiande-ribbon-02.webp,product-steel-teardrop.html,"Abstract metal sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-yantai-01.jpg,product-steel-teardrop.html,"Anchor sculpture, Yantai card",600,800,1200x1500,4/5,cover,center center,Project gallery yantai. Watermarked source 61029978.
+project-yantai-01.webp,product-steel-teardrop.html,"Anchor sculpture, Yantai card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+category-monuments-standin.jpg,product-monument-standin.html,Thumbnail 1,600,800,1600x1200,4/3,cover,center center,TODO stand-in. The Chinese site has no monument photograph. Closest existing work (Ningdu figure). Replace this file.
+category-monuments-standin.webp,product-monument-standin.html,Thumbnail 1 (webp),600,800,1600x1200,4/3,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+category-monuments-standin.jpg,product-monument-standin.html,Gallery 1,600,800,1600x1200,4/3,cover,center center,TODO stand-in. The Chinese site has no monument photograph. Closest existing work (Ningdu figure). Replace this file.
+category-monuments-standin.webp,product-monument-standin.html,Gallery 1 (webp),600,800,1600x1200,4/3,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-ningdu-02.jpg,product-monument-standin.html,Thumbnail 2,600,800,1200x1500,4/5,cover,center center,Project gallery ningdu. Watermarked source 61029994.
+project-ningdu-02.webp,product-monument-standin.html,Thumbnail 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-ningdu-02.jpg,product-monument-standin.html,Gallery 2,600,800,1200x1500,4/5,cover,center center,Project gallery ningdu. Watermarked source 61029994.
+project-ningdu-02.webp,product-monument-standin.html,Gallery 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+monument-standin-detail.jpg,product-monument-standin.html,Thumbnail 3,600,800,1600x1600,1/1,cover,center center,TODO stand-in detail. Not a confirmed monument photograph.
+monument-standin-detail.webp,product-monument-standin.html,Thumbnail 3 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+monument-standin-detail.jpg,product-monument-standin.html,Gallery 3,600,800,1600x1600,1/1,cover,center center,TODO stand-in detail. Not a confirmed monument photograph.
+monument-standin-detail.webp,product-monument-standin.html,Gallery 3 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-ningdu-02.jpg,product-monument-standin.html,Statue by the water card,600,800,1200x1500,4/5,cover,center center,Project gallery ningdu. Watermarked source 61029994.
+project-ningdu-02.webp,product-monument-standin.html,Statue by the water card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-monument-standin.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-monument-standin.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-phoenix.jpg,product-monument-standin.html,Fiberglass phoenix card,600,800,1600x1600,1/1,cover,center center,Product page. Same source as the garden category image; separate file.
+product-phoenix.webp,product-monument-standin.html,Fiberglass phoenix card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-monument-standin.html,"Fiberglass figure, blue card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-monument-standin.html,"Fiberglass figure, blue card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-phoenix.jpg,product-phoenix.html,Thumbnail 1,600,800,1600x1600,1/1,cover,center center,Product page. Same source as the garden category image; separate file.
+product-phoenix.webp,product-phoenix.html,Thumbnail 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-phoenix.jpg,product-phoenix.html,Gallery 1,600,800,1600x1600,1/1,cover,center center,Product page. Same source as the garden category image; separate file.
+product-phoenix.webp,product-phoenix.html,Gallery 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-pegasus.jpg,product-phoenix.html,Fiberglass pegasus card,600,800,1600x1600,1/1,cover,center center,Product page. Catalogue item titled 玻璃钢雕塑 on the Chinese site.
+product-pegasus.webp,product-phoenix.html,Fiberglass pegasus card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xishui-01.jpg,product-phoenix.html,"Horse group, Xishui County card",600,800,1200x1500,4/5,cover,center center,Project gallery xishui. Watermarked source 61030006.
+project-xishui-01.webp,product-phoenix.html,"Horse group, Xishui County card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-baotou-01.jpg,product-phoenix.html,White stone with red discs card,600,800,1200x1500,4/5,cover,center center,Project gallery baotou. Watermarked source 61030025.
+project-baotou-01.webp,product-phoenix.html,White stone with red discs card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-phoenix.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-phoenix.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-frp-blue.html,Thumbnail 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-frp-blue.html,Thumbnail 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-frp-blue.html,Gallery 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-frp-blue.html,Gallery 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-frp-blue.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-frp-blue.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,product-frp-blue.html,"Ring sculpture, Sanya card",600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,product-frp-blue.html,"Ring sculpture, Sanya card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-02.jpg,product-frp-blue.html,"Abstract metal sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030009.
+project-jiande-ribbon-02.webp,product-frp-blue.html,"Abstract metal sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-yantai-01.jpg,product-frp-blue.html,"Anchor sculpture, Yantai card",600,800,1200x1500,4/5,cover,center center,Project gallery yantai. Watermarked source 61029978.
+project-yantai-01.webp,product-frp-blue.html,"Anchor sculpture, Yantai card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-01.jpg,product-figure-chamdo.html,Thumbnail 1,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029957.
+project-chamdo-01.webp,product-figure-chamdo.html,Thumbnail 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-01.jpg,product-figure-chamdo.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029957.
+project-chamdo-01.webp,product-figure-chamdo.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-02.jpg,product-figure-chamdo.html,Thumbnail 2,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029958.
+project-chamdo-02.webp,product-figure-chamdo.html,Thumbnail 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-02.jpg,product-figure-chamdo.html,Gallery 2,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029958.
+project-chamdo-02.webp,product-figure-chamdo.html,Gallery 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-03.jpg,product-figure-chamdo.html,Thumbnail 3,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029959.
+project-chamdo-03.webp,product-figure-chamdo.html,Thumbnail 3 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-03.jpg,product-figure-chamdo.html,Gallery 3,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029959.
+project-chamdo-03.webp,product-figure-chamdo.html,Gallery 3 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-04.jpg,product-figure-chamdo.html,Thumbnail 4,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029960.
+project-chamdo-04.webp,product-figure-chamdo.html,Thumbnail 4 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-04.jpg,product-figure-chamdo.html,Gallery 4,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029960.
+project-chamdo-04.webp,product-figure-chamdo.html,Gallery 4 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-05.jpg,product-figure-chamdo.html,Thumbnail 5,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029961.
+project-chamdo-05.webp,product-figure-chamdo.html,Thumbnail 5 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-05.jpg,product-figure-chamdo.html,Gallery 5,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029961.
+project-chamdo-05.webp,product-figure-chamdo.html,Gallery 5 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-06.jpg,product-figure-chamdo.html,Thumbnail 6,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029962.
+project-chamdo-06.webp,product-figure-chamdo.html,Thumbnail 6 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-06.jpg,product-figure-chamdo.html,Gallery 6,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029962.
+project-chamdo-06.webp,product-figure-chamdo.html,Gallery 6 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-07.jpg,product-figure-chamdo.html,Thumbnail 7,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029963.
+project-chamdo-07.webp,product-figure-chamdo.html,Thumbnail 7 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-07.jpg,product-figure-chamdo.html,Gallery 7,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029963.
+project-chamdo-07.webp,product-figure-chamdo.html,Gallery 7 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-08.jpg,product-figure-chamdo.html,Thumbnail 8,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029964.
+project-chamdo-08.webp,product-figure-chamdo.html,Thumbnail 8 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-08.jpg,product-figure-chamdo.html,Gallery 8,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029964.
+project-chamdo-08.webp,product-figure-chamdo.html,Gallery 8 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-figure-chamdo.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-figure-chamdo.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+category-monuments-standin.jpg,product-figure-chamdo.html,Monument photograph to follow card,600,800,1600x1200,4/3,cover,center center,TODO stand-in. The Chinese site has no monument photograph. Closest existing work (Ningdu figure). Replace this file.
+category-monuments-standin.webp,product-figure-chamdo.html,Monument photograph to follow card (webp),600,800,1600x1200,4/3,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-phoenix.jpg,product-figure-chamdo.html,Fiberglass phoenix card,600,800,1600x1600,1/1,cover,center center,Product page. Same source as the garden category image; separate file.
+product-phoenix.webp,product-figure-chamdo.html,Fiberglass phoenix card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-figure-chamdo.html,"Fiberglass figure, blue card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-figure-chamdo.html,"Fiberglass figure, blue card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,product-steel-ring.html,Thumbnail 1,600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,product-steel-ring.html,Thumbnail 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,product-steel-ring.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,product-steel-ring.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-steel-ring.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-steel-ring.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-steel-ring.html,"Fiberglass figure, blue card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-steel-ring.html,"Fiberglass figure, blue card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-02.jpg,product-steel-ring.html,"Abstract metal sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030009.
+project-jiande-ribbon-02.webp,product-steel-ring.html,"Abstract metal sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-yantai-01.jpg,product-steel-ring.html,"Anchor sculpture, Yantai card",600,800,1200x1500,4/5,cover,center center,Project gallery yantai. Watermarked source 61029978.
+project-yantai-01.webp,product-steel-ring.html,"Anchor sculpture, Yantai card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-pegasus.jpg,product-pegasus.html,Thumbnail 1,600,800,1600x1600,1/1,cover,center center,Product page. Catalogue item titled 玻璃钢雕塑 on the Chinese site.
+product-pegasus.webp,product-pegasus.html,Thumbnail 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-pegasus.jpg,product-pegasus.html,Gallery 1,600,800,1600x1600,1/1,cover,center center,Product page. Catalogue item titled 玻璃钢雕塑 on the Chinese site.
+product-pegasus.webp,product-pegasus.html,Gallery 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-phoenix.jpg,product-pegasus.html,Fiberglass phoenix card,600,800,1600x1600,1/1,cover,center center,Product page. Same source as the garden category image; separate file.
+product-phoenix.webp,product-pegasus.html,Fiberglass phoenix card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xishui-01.jpg,product-pegasus.html,"Horse group, Xishui County card",600,800,1200x1500,4/5,cover,center center,Project gallery xishui. Watermarked source 61030006.
+project-xishui-01.webp,product-pegasus.html,"Horse group, Xishui County card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-baotou-01.jpg,product-pegasus.html,White stone with red discs card,600,800,1200x1500,4/5,cover,center center,Project gallery baotou. Watermarked source 61030025.
+project-baotou-01.webp,product-pegasus.html,White stone with red discs card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-pegasus.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-pegasus.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-01.jpg,product-signage-pylon.html,Thumbnail 1,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029991.
+project-pylon-01.webp,product-signage-pylon.html,Thumbnail 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-01.jpg,product-signage-pylon.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029991.
+project-pylon-01.webp,product-signage-pylon.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-02.jpg,product-signage-pylon.html,Thumbnail 2,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029984.
+project-pylon-02.webp,product-signage-pylon.html,Thumbnail 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-02.jpg,product-signage-pylon.html,Gallery 2,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029984.
+project-pylon-02.webp,product-signage-pylon.html,Gallery 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-03.jpg,product-signage-pylon.html,Thumbnail 3,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029985.
+project-pylon-03.webp,product-signage-pylon.html,Thumbnail 3 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-03.jpg,product-signage-pylon.html,Gallery 3,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029985.
+project-pylon-03.webp,product-signage-pylon.html,Gallery 3 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-04.jpg,product-signage-pylon.html,Thumbnail 4,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029986.
+project-pylon-04.webp,product-signage-pylon.html,Thumbnail 4 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-04.jpg,product-signage-pylon.html,Gallery 4,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029986.
+project-pylon-04.webp,product-signage-pylon.html,Gallery 4 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-05.jpg,product-signage-pylon.html,Thumbnail 5,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029987.
+project-pylon-05.webp,product-signage-pylon.html,Thumbnail 5 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-05.jpg,product-signage-pylon.html,Gallery 5,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029987.
+project-pylon-05.webp,product-signage-pylon.html,Gallery 5 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-06.jpg,product-signage-pylon.html,Thumbnail 6,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029988.
+project-pylon-06.webp,product-signage-pylon.html,Thumbnail 6 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-06.jpg,product-signage-pylon.html,Gallery 6,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029988.
+project-pylon-06.webp,product-signage-pylon.html,Gallery 6 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-07.jpg,product-signage-pylon.html,Thumbnail 7,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029989.
+project-pylon-07.webp,product-signage-pylon.html,Thumbnail 7 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-07.jpg,product-signage-pylon.html,Gallery 7,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029989.
+project-pylon-07.webp,product-signage-pylon.html,Gallery 7 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-08.jpg,product-signage-pylon.html,Thumbnail 8,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029990.
+project-pylon-08.webp,product-signage-pylon.html,Thumbnail 8 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-08.jpg,product-signage-pylon.html,Gallery 8,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029990.
+project-pylon-08.webp,product-signage-pylon.html,Gallery 8 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-suzhou-03.jpg,product-signage-pylon.html,"Tree-form steel frame, Suzhou card",600,800,1200x1500,4/5,cover,center center,Project gallery suzhou. Watermarked source 61029973.
+project-suzhou-03.webp,product-signage-pylon.html,"Tree-form steel frame, Suzhou card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xiyu-01.jpg,product-signage-pylon.html,"Village entrance sculpture, Xiyu card",600,800,1200x1500,4/5,cover,center center,Project gallery xiyu. Watermarked source 61030021.
+project-xiyu-01.webp,product-signage-pylon.html,"Village entrance sculpture, Xiyu card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-nantong-01.jpg,product-signage-pylon.html,"Highway interchange, Nantong card",600,800,1200x1500,4/5,cover,center center,Project gallery nantong. Watermarked source 61029998.
+project-nantong-01.webp,product-signage-pylon.html,"Highway interchange, Nantong card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-huimin-01.jpg,product-signage-pylon.html,Engraved scroll sign card,600,800,1200x1500,4/5,cover,center center,Project gallery huimin. Watermarked source 61030018.
+project-huimin-01.webp,product-signage-pylon.html,Engraved scroll sign card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-ningdu-02.jpg,product-ningdu-water.html,Thumbnail 1,600,800,1200x1500,4/5,cover,center center,Project gallery ningdu. Watermarked source 61029994.
+project-ningdu-02.webp,product-ningdu-water.html,Thumbnail 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-ningdu-02.jpg,product-ningdu-water.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery ningdu. Watermarked source 61029994.
+project-ningdu-02.webp,product-ningdu-water.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+category-monuments-standin.jpg,product-ningdu-water.html,Monument photograph to follow card,600,800,1600x1200,4/3,cover,center center,TODO stand-in. The Chinese site has no monument photograph. Closest existing work (Ningdu figure). Replace this file.
+category-monuments-standin.webp,product-ningdu-water.html,Monument photograph to follow card (webp),600,800,1600x1200,4/3,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-ningdu-water.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-ningdu-water.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-phoenix.jpg,product-ningdu-water.html,Fiberglass phoenix card,600,800,1600x1600,1/1,cover,center center,Product page. Same source as the garden category image; separate file.
+product-phoenix.webp,product-ningdu-water.html,Fiberglass phoenix card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-ningdu-water.html,"Fiberglass figure, blue card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-ningdu-water.html,"Fiberglass figure, blue card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-02.jpg,product-steel-ribbon.html,Thumbnail 1,600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030009.
+project-jiande-ribbon-02.webp,product-steel-ribbon.html,Thumbnail 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-02.jpg,product-steel-ribbon.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030009.
+project-jiande-ribbon-02.webp,product-steel-ribbon.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-01.jpg,product-steel-ribbon.html,Thumbnail 2,600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030008.
+project-jiande-ribbon-01.webp,product-steel-ribbon.html,Thumbnail 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-01.jpg,product-steel-ribbon.html,Gallery 2,600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030008.
+project-jiande-ribbon-01.webp,product-steel-ribbon.html,Gallery 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-03.jpg,product-steel-ribbon.html,Thumbnail 3,600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030010.
+project-jiande-ribbon-03.webp,product-steel-ribbon.html,Thumbnail 3 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-03.jpg,product-steel-ribbon.html,Gallery 3,600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030010.
+project-jiande-ribbon-03.webp,product-steel-ribbon.html,Gallery 3 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-steel-ribbon.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-steel-ribbon.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-steel-ribbon.html,"Fiberglass figure, blue card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-steel-ribbon.html,"Fiberglass figure, blue card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,product-steel-ribbon.html,"Ring sculpture, Sanya card",600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,product-steel-ribbon.html,"Ring sculpture, Sanya card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-yantai-01.jpg,product-steel-ribbon.html,"Anchor sculpture, Yantai card",600,800,1200x1500,4/5,cover,center center,Project gallery yantai. Watermarked source 61029978.
+project-yantai-01.webp,product-steel-ribbon.html,"Anchor sculpture, Yantai card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xishui-01.jpg,product-horses-xishui.html,Thumbnail 1,600,800,1200x1500,4/5,cover,center center,Project gallery xishui. Watermarked source 61030006.
+project-xishui-01.webp,product-horses-xishui.html,Thumbnail 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xishui-01.jpg,product-horses-xishui.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery xishui. Watermarked source 61030006.
+project-xishui-01.webp,product-horses-xishui.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xishui-02.jpg,product-horses-xishui.html,Thumbnail 2,600,800,1200x1500,4/5,cover,center center,Project gallery xishui. Watermarked source 61030005.
+project-xishui-02.webp,product-horses-xishui.html,Thumbnail 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xishui-02.jpg,product-horses-xishui.html,Gallery 2,600,800,1200x1500,4/5,cover,center center,Project gallery xishui. Watermarked source 61030005.
+project-xishui-02.webp,product-horses-xishui.html,Gallery 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-phoenix.jpg,product-horses-xishui.html,Fiberglass phoenix card,600,800,1600x1600,1/1,cover,center center,Product page. Same source as the garden category image; separate file.
+product-phoenix.webp,product-horses-xishui.html,Fiberglass phoenix card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-pegasus.jpg,product-horses-xishui.html,Fiberglass pegasus card,600,800,1600x1600,1/1,cover,center center,Product page. Catalogue item titled 玻璃钢雕塑 on the Chinese site.
+product-pegasus.webp,product-horses-xishui.html,Fiberglass pegasus card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-baotou-01.jpg,product-horses-xishui.html,White stone with red discs card,600,800,1200x1500,4/5,cover,center center,Project gallery baotou. Watermarked source 61030025.
+project-baotou-01.webp,product-horses-xishui.html,White stone with red discs card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-horses-xishui.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-horses-xishui.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-yantai-01.jpg,product-steel-anchor.html,Thumbnail 1,600,800,1200x1500,4/5,cover,center center,Project gallery yantai. Watermarked source 61029978.
+project-yantai-01.webp,product-steel-anchor.html,Thumbnail 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-yantai-01.jpg,product-steel-anchor.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery yantai. Watermarked source 61029978.
+project-yantai-01.webp,product-steel-anchor.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-steel-anchor.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-steel-anchor.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-steel-anchor.html,"Fiberglass figure, blue card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-steel-anchor.html,"Fiberglass figure, blue card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,product-steel-anchor.html,"Ring sculpture, Sanya card",600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,product-steel-anchor.html,"Ring sculpture, Sanya card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-02.jpg,product-steel-anchor.html,"Abstract metal sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030009.
+project-jiande-ribbon-02.webp,product-steel-anchor.html,"Abstract metal sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-baotou-01.jpg,product-garden-baotou.html,Thumbnail 1,600,800,1200x1500,4/5,cover,center center,Project gallery baotou. Watermarked source 61030025.
+project-baotou-01.webp,product-garden-baotou.html,Thumbnail 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-baotou-01.jpg,product-garden-baotou.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery baotou. Watermarked source 61030025.
+project-baotou-01.webp,product-garden-baotou.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-phoenix.jpg,product-garden-baotou.html,Fiberglass phoenix card,600,800,1600x1600,1/1,cover,center center,Product page. Same source as the garden category image; separate file.
+product-phoenix.webp,product-garden-baotou.html,Fiberglass phoenix card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-pegasus.jpg,product-garden-baotou.html,Fiberglass pegasus card,600,800,1600x1600,1/1,cover,center center,Product page. Catalogue item titled 玻璃钢雕塑 on the Chinese site.
+product-pegasus.webp,product-garden-baotou.html,Fiberglass pegasus card (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xishui-01.jpg,product-garden-baotou.html,"Horse group, Xishui County card",600,800,1200x1500,4/5,cover,center center,Project gallery xishui. Watermarked source 61030006.
+project-xishui-01.webp,product-garden-baotou.html,"Horse group, Xishui County card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-garden-baotou.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-garden-baotou.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-burger.jpg,product-frp-burger.html,Thumbnail 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-burger.webp,product-frp-burger.html,Thumbnail 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-burger.jpg,product-frp-burger.html,Gallery 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-burger.webp,product-frp-burger.html,Gallery 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-frp-burger.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-frp-burger.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-frp-burger.html,"Fiberglass figure, blue card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-frp-burger.html,"Fiberglass figure, blue card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,product-frp-burger.html,"Ring sculpture, Sanya card",600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,product-frp-burger.html,"Ring sculpture, Sanya card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-02.jpg,product-frp-burger.html,"Abstract metal sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030009.
+project-jiande-ribbon-02.webp,product-frp-burger.html,"Abstract metal sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-pair.jpg,product-frp-pair.html,Thumbnail 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-pair.webp,product-frp-pair.html,Thumbnail 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-pair.jpg,product-frp-pair.html,Gallery 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-pair.webp,product-frp-pair.html,Gallery 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-frp-pair.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-frp-pair.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-frp-pair.html,"Fiberglass figure, blue card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-frp-pair.html,"Fiberglass figure, blue card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,product-frp-pair.html,"Ring sculpture, Sanya card",600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,product-frp-pair.html,"Ring sculpture, Sanya card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-02.jpg,product-frp-pair.html,"Abstract metal sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030009.
+project-jiande-ribbon-02.webp,product-frp-pair.html,"Abstract metal sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-suzhou-03.jpg,product-signage-suzhou.html,Thumbnail 1,600,800,1200x1500,4/5,cover,center center,Project gallery suzhou. Watermarked source 61029973.
+project-suzhou-03.webp,product-signage-suzhou.html,Thumbnail 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-suzhou-03.jpg,product-signage-suzhou.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery suzhou. Watermarked source 61029973.
+project-suzhou-03.webp,product-signage-suzhou.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-suzhou-02.jpg,product-signage-suzhou.html,Thumbnail 2,600,800,1200x1500,4/5,cover,center center,Project gallery suzhou. Watermarked source 61029972.
+project-suzhou-02.webp,product-signage-suzhou.html,Thumbnail 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-suzhou-02.jpg,product-signage-suzhou.html,Gallery 2,600,800,1200x1500,4/5,cover,center center,Project gallery suzhou. Watermarked source 61029972.
+project-suzhou-02.webp,product-signage-suzhou.html,Gallery 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-suzhou-01.jpg,product-signage-suzhou.html,Thumbnail 3,600,800,1200x1500,4/5,cover,center center,Project gallery suzhou. Watermarked source 61029974.
+project-suzhou-01.webp,product-signage-suzhou.html,Thumbnail 3 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-suzhou-01.jpg,product-signage-suzhou.html,Gallery 3,600,800,1200x1500,4/5,cover,center center,Project gallery suzhou. Watermarked source 61029974.
+project-suzhou-01.webp,product-signage-suzhou.html,Gallery 3 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-01.jpg,product-signage-suzhou.html,Landmark pylon card,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029991.
+project-pylon-01.webp,product-signage-suzhou.html,Landmark pylon card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xiyu-01.jpg,product-signage-suzhou.html,"Village entrance sculpture, Xiyu card",600,800,1200x1500,4/5,cover,center center,Project gallery xiyu. Watermarked source 61030021.
+project-xiyu-01.webp,product-signage-suzhou.html,"Village entrance sculpture, Xiyu card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-nantong-01.jpg,product-signage-suzhou.html,"Highway interchange, Nantong card",600,800,1200x1500,4/5,cover,center center,Project gallery nantong. Watermarked source 61029998.
+project-nantong-01.webp,product-signage-suzhou.html,"Highway interchange, Nantong card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-huimin-01.jpg,product-signage-suzhou.html,Engraved scroll sign card,600,800,1200x1500,4/5,cover,center center,Project gallery huimin. Watermarked source 61030018.
+project-huimin-01.webp,product-signage-suzhou.html,Engraved scroll sign card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xiyu-01.jpg,product-signage-xiyu.html,Thumbnail 1,600,800,1200x1500,4/5,cover,center center,Project gallery xiyu. Watermarked source 61030021.
+project-xiyu-01.webp,product-signage-xiyu.html,Thumbnail 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xiyu-01.jpg,product-signage-xiyu.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery xiyu. Watermarked source 61030021.
+project-xiyu-01.webp,product-signage-xiyu.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-01.jpg,product-signage-xiyu.html,Landmark pylon card,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029991.
+project-pylon-01.webp,product-signage-xiyu.html,Landmark pylon card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-suzhou-03.jpg,product-signage-xiyu.html,"Tree-form steel frame, Suzhou card",600,800,1200x1500,4/5,cover,center center,Project gallery suzhou. Watermarked source 61029973.
+project-suzhou-03.webp,product-signage-xiyu.html,"Tree-form steel frame, Suzhou card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-nantong-01.jpg,product-signage-xiyu.html,"Highway interchange, Nantong card",600,800,1200x1500,4/5,cover,center center,Project gallery nantong. Watermarked source 61029998.
+project-nantong-01.webp,product-signage-xiyu.html,"Highway interchange, Nantong card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-huimin-01.jpg,product-signage-xiyu.html,Engraved scroll sign card,600,800,1200x1500,4/5,cover,center center,Project gallery huimin. Watermarked source 61030018.
+project-huimin-01.webp,product-signage-xiyu.html,Engraved scroll sign card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-koi.jpg,product-frp-koi.html,Thumbnail 1,600,800,1600x1600,1/1,cover,center center,"Catalogue item titled only 玻璃钢雕塑. Descriptive name, not an official model name."
+product-frp-koi.webp,product-frp-koi.html,Thumbnail 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-koi.jpg,product-frp-koi.html,Gallery 1,600,800,1600x1600,1/1,cover,center center,"Catalogue item titled only 玻璃钢雕塑. Descriptive name, not an official model name."
+product-frp-koi.webp,product-frp-koi.html,Gallery 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-frp-koi.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-frp-koi.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-frp-koi.html,"Fiberglass figure, blue card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-frp-koi.html,"Fiberglass figure, blue card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,product-frp-koi.html,"Ring sculpture, Sanya card",600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,product-frp-koi.html,"Ring sculpture, Sanya card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-02.jpg,product-frp-koi.html,"Abstract metal sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030009.
+project-jiande-ribbon-02.webp,product-frp-koi.html,"Abstract metal sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-nantong-01.jpg,product-signage-nantong.html,Thumbnail 1,600,800,1200x1500,4/5,cover,center center,Project gallery nantong. Watermarked source 61029998.
+project-nantong-01.webp,product-signage-nantong.html,Thumbnail 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-nantong-01.jpg,product-signage-nantong.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery nantong. Watermarked source 61029998.
+project-nantong-01.webp,product-signage-nantong.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-nantong-02.jpg,product-signage-nantong.html,Thumbnail 2,600,800,1200x1500,4/5,cover,center center,Project gallery nantong. Watermarked source 61029997.
+project-nantong-02.webp,product-signage-nantong.html,Thumbnail 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-nantong-02.jpg,product-signage-nantong.html,Gallery 2,600,800,1200x1500,4/5,cover,center center,Project gallery nantong. Watermarked source 61029997.
+project-nantong-02.webp,product-signage-nantong.html,Gallery 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-01.jpg,product-signage-nantong.html,Landmark pylon card,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029991.
+project-pylon-01.webp,product-signage-nantong.html,Landmark pylon card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-suzhou-03.jpg,product-signage-nantong.html,"Tree-form steel frame, Suzhou card",600,800,1200x1500,4/5,cover,center center,Project gallery suzhou. Watermarked source 61029973.
+project-suzhou-03.webp,product-signage-nantong.html,"Tree-form steel frame, Suzhou card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xiyu-01.jpg,product-signage-nantong.html,"Village entrance sculpture, Xiyu card",600,800,1200x1500,4/5,cover,center center,Project gallery xiyu. Watermarked source 61030021.
+project-xiyu-01.webp,product-signage-nantong.html,"Village entrance sculpture, Xiyu card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-huimin-01.jpg,product-signage-nantong.html,Engraved scroll sign card,600,800,1200x1500,4/5,cover,center center,Project gallery huimin. Watermarked source 61030018.
+project-huimin-01.webp,product-signage-nantong.html,Engraved scroll sign card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-teal.jpg,product-frp-teal.html,Thumbnail 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-teal.webp,product-frp-teal.html,Thumbnail 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-teal.jpg,product-frp-teal.html,Gallery 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-teal.webp,product-frp-teal.html,Gallery 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-frp-teal.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-frp-teal.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-frp-teal.html,"Fiberglass figure, blue card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-frp-teal.html,"Fiberglass figure, blue card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,product-frp-teal.html,"Ring sculpture, Sanya card",600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,product-frp-teal.html,"Ring sculpture, Sanya card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-02.jpg,product-frp-teal.html,"Abstract metal sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030009.
+project-jiande-ribbon-02.webp,product-frp-teal.html,"Abstract metal sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-noodles.jpg,product-frp-noodles.html,Thumbnail 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-noodles.webp,product-frp-noodles.html,Thumbnail 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-noodles.jpg,product-frp-noodles.html,Gallery 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-noodles.webp,product-frp-noodles.html,Gallery 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-frp-noodles.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-frp-noodles.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-frp-noodles.html,"Fiberglass figure, blue card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-frp-noodles.html,"Fiberglass figure, blue card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,product-frp-noodles.html,"Ring sculpture, Sanya card",600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,product-frp-noodles.html,"Ring sculpture, Sanya card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-02.jpg,product-frp-noodles.html,"Abstract metal sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030009.
+project-jiande-ribbon-02.webp,product-frp-noodles.html,"Abstract metal sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-deer.jpg,product-frp-deer.html,Thumbnail 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-deer.webp,product-frp-deer.html,Thumbnail 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-deer.jpg,product-frp-deer.html,Gallery 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-deer.webp,product-frp-deer.html,Gallery 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-frp-deer.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-frp-deer.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-frp-deer.html,"Fiberglass figure, blue card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-frp-deer.html,"Fiberglass figure, blue card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,product-frp-deer.html,"Ring sculpture, Sanya card",600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,product-frp-deer.html,"Ring sculpture, Sanya card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-02.jpg,product-frp-deer.html,"Abstract metal sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030009.
+project-jiande-ribbon-02.webp,product-frp-deer.html,"Abstract metal sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-sheep.jpg,product-frp-sheep.html,Thumbnail 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-sheep.webp,product-frp-sheep.html,Thumbnail 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-sheep.jpg,product-frp-sheep.html,Gallery 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-sheep.webp,product-frp-sheep.html,Gallery 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-frp-sheep.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-frp-sheep.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-frp-sheep.html,"Fiberglass figure, blue card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-frp-sheep.html,"Fiberglass figure, blue card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,product-frp-sheep.html,"Ring sculpture, Sanya card",600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,product-frp-sheep.html,"Ring sculpture, Sanya card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-02.jpg,product-frp-sheep.html,"Abstract metal sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030009.
+project-jiande-ribbon-02.webp,product-frp-sheep.html,"Abstract metal sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-cow.jpg,product-frp-cow.html,Thumbnail 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-cow.webp,product-frp-cow.html,Thumbnail 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-cow.jpg,product-frp-cow.html,Gallery 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-cow.webp,product-frp-cow.html,Gallery 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-frp-cow.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-frp-cow.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-frp-cow.html,"Fiberglass figure, blue card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-frp-cow.html,"Fiberglass figure, blue card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,product-frp-cow.html,"Ring sculpture, Sanya card",600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,product-frp-cow.html,"Ring sculpture, Sanya card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-02.jpg,product-frp-cow.html,"Abstract metal sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030009.
+project-jiande-ribbon-02.webp,product-frp-cow.html,"Abstract metal sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-goldfish.jpg,product-frp-goldfish.html,Thumbnail 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-goldfish.webp,product-frp-goldfish.html,Thumbnail 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-goldfish.jpg,product-frp-goldfish.html,Gallery 1,600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-goldfish.webp,product-frp-goldfish.html,Gallery 1 (webp),600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,product-frp-goldfish.html,"Mirrored sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,product-frp-goldfish.html,"Mirrored sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+product-frp-blue.jpg,product-frp-goldfish.html,"Fiberglass figure, blue card",600,800,1600x1600,1/1,cover,center center,Catalogue item titled only 玻璃钢雕塑.
+product-frp-blue.webp,product-frp-goldfish.html,"Fiberglass figure, blue card (webp)",600,800,1600x1600,1/1,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,product-frp-goldfish.html,"Ring sculpture, Sanya card",600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,product-frp-goldfish.html,"Ring sculpture, Sanya card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-02.jpg,product-frp-goldfish.html,"Abstract metal sculpture, Jiande card",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030009.
+project-jiande-ribbon-02.webp,product-frp-goldfish.html,"Abstract metal sculpture, Jiande card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-huimin-01.jpg,product-signage-huimin.html,Thumbnail 1,600,800,1200x1500,4/5,cover,center center,Project gallery huimin. Watermarked source 61030018.
+project-huimin-01.webp,product-signage-huimin.html,Thumbnail 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-huimin-01.jpg,product-signage-huimin.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery huimin. Watermarked source 61030018.
+project-huimin-01.webp,product-signage-huimin.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-01.jpg,product-signage-huimin.html,Landmark pylon card,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029991.
+project-pylon-01.webp,product-signage-huimin.html,Landmark pylon card (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-suzhou-03.jpg,product-signage-huimin.html,"Tree-form steel frame, Suzhou card",600,800,1200x1500,4/5,cover,center center,Project gallery suzhou. Watermarked source 61029973.
+project-suzhou-03.webp,product-signage-huimin.html,"Tree-form steel frame, Suzhou card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xiyu-01.jpg,product-signage-huimin.html,"Village entrance sculpture, Xiyu card",600,800,1200x1500,4/5,cover,center center,Project gallery xiyu. Watermarked source 61030021.
+project-xiyu-01.webp,product-signage-huimin.html,"Village entrance sculpture, Xiyu card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-nantong-01.jpg,product-signage-huimin.html,"Highway interchange, Nantong card",600,800,1200x1500,4/5,cover,center center,Project gallery nantong. Watermarked source 61029998.
+project-nantong-01.webp,product-signage-huimin.html,"Highway interchange, Nantong card (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-01.jpg,projects.html,"Chamdo, Tibet cover",600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029957.
+project-chamdo-01.webp,projects.html,"Chamdo, Tibet cover (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-suzhou-01.jpg,projects.html,Suzhou cover,600,800,1200x1500,4/5,cover,center center,Project gallery suzhou. Watermarked source 61029974.
+project-suzhou-01.webp,projects.html,Suzhou cover (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-yantai-01.jpg,projects.html,"Bajiawan, Yantai, Shandong cover",600,800,1200x1500,4/5,cover,center center,Project gallery yantai. Watermarked source 61029978.
+project-yantai-01.webp,projects.html,"Bajiawan, Yantai, Shandong cover (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,projects.html,Sanya cover,600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,projects.html,Sanya cover (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-01.jpg,projects.html,Landmark pylon cover,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029991.
+project-pylon-01.webp,projects.html,Landmark pylon cover (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-ningdu-01.jpg,projects.html,"Ningdu County, Ganzhou, Jiangxi cover",600,800,1200x1500,4/5,cover,center center,Project gallery ningdu. Watermarked source 61029993.
+project-ningdu-01.webp,projects.html,"Ningdu County, Ganzhou, Jiangxi cover (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-nantong-01.jpg,projects.html,"Highway interchange, Nantong, Jiangsu cover",600,800,1200x1500,4/5,cover,center center,Project gallery nantong. Watermarked source 61029998.
+project-nantong-01.webp,projects.html,"Highway interchange, Nantong, Jiangsu cover (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xishui-01.jpg,projects.html,"Xishui County, Hubei cover",600,800,1200x1500,4/5,cover,center center,Project gallery xishui. Watermarked source 61030006.
+project-xishui-01.webp,projects.html,"Xishui County, Hubei cover (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-01.jpg,projects.html,"Jiande, Hangzhou — horse group cover",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030008.
+project-jiande-ribbon-01.webp,projects.html,"Jiande, Hangzhou — horse group cover (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,projects.html,"Jiande, Hangzhou — mirrored sculpture cover",600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,projects.html,"Jiande, Hangzhou — mirrored sculpture cover (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-baotou-01.jpg,projects.html,"Qingshan District, Baotou cover",600,800,1200x1500,4/5,cover,center center,Project gallery baotou. Watermarked source 61030025.
+project-baotou-01.webp,projects.html,"Qingshan District, Baotou cover (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xiyu-01.jpg,projects.html,"Xiyu Village, Beijing cover",600,800,1200x1500,4/5,cover,center center,Project gallery xiyu. Watermarked source 61030021.
+project-xiyu-01.webp,projects.html,"Xiyu Village, Beijing cover (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-huimin-01.jpg,projects.html,"Huimin County, Binzhou cover",600,800,1200x1500,4/5,cover,center center,Project gallery huimin. Watermarked source 61030018.
+project-huimin-01.webp,projects.html,"Huimin County, Binzhou cover (webp)",600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-01.jpg,project-chamdo.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029957.
+project-chamdo-01.webp,project-chamdo.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-02.jpg,project-chamdo.html,Gallery 2,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029958.
+project-chamdo-02.webp,project-chamdo.html,Gallery 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-03.jpg,project-chamdo.html,Gallery 3,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029959.
+project-chamdo-03.webp,project-chamdo.html,Gallery 3 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-04.jpg,project-chamdo.html,Gallery 4,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029960.
+project-chamdo-04.webp,project-chamdo.html,Gallery 4 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-05.jpg,project-chamdo.html,Gallery 5,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029961.
+project-chamdo-05.webp,project-chamdo.html,Gallery 5 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-06.jpg,project-chamdo.html,Gallery 6,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029962.
+project-chamdo-06.webp,project-chamdo.html,Gallery 6 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-07.jpg,project-chamdo.html,Gallery 7,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029963.
+project-chamdo-07.webp,project-chamdo.html,Gallery 7 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-chamdo-08.jpg,project-chamdo.html,Gallery 8,600,800,1200x1500,4/5,cover,center center,Project gallery chamdo. Watermarked source 61029964.
+project-chamdo-08.webp,project-chamdo.html,Gallery 8 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-suzhou-01.jpg,project-suzhou.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery suzhou. Watermarked source 61029974.
+project-suzhou-01.webp,project-suzhou.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-suzhou-02.jpg,project-suzhou.html,Gallery 2,600,800,1200x1500,4/5,cover,center center,Project gallery suzhou. Watermarked source 61029972.
+project-suzhou-02.webp,project-suzhou.html,Gallery 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-suzhou-03.jpg,project-suzhou.html,Gallery 3,600,800,1200x1500,4/5,cover,center center,Project gallery suzhou. Watermarked source 61029973.
+project-suzhou-03.webp,project-suzhou.html,Gallery 3 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-yantai-01.jpg,project-yantai.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery yantai. Watermarked source 61029978.
+project-yantai-01.webp,project-yantai.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-yantai-02.jpg,project-yantai.html,Gallery 2,600,800,1200x1500,4/5,cover,center center,Project gallery yantai. Watermarked source 61029979.
+project-yantai-02.webp,project-yantai.html,Gallery 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-sanya-01.jpg,project-sanya.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery sanya. Watermarked source 61029981.
+project-sanya-01.webp,project-sanya.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-01.jpg,project-pylon.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029991.
+project-pylon-01.webp,project-pylon.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-02.jpg,project-pylon.html,Gallery 2,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029984.
+project-pylon-02.webp,project-pylon.html,Gallery 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-03.jpg,project-pylon.html,Gallery 3,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029985.
+project-pylon-03.webp,project-pylon.html,Gallery 3 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-04.jpg,project-pylon.html,Gallery 4,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029986.
+project-pylon-04.webp,project-pylon.html,Gallery 4 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-05.jpg,project-pylon.html,Gallery 5,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029987.
+project-pylon-05.webp,project-pylon.html,Gallery 5 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-06.jpg,project-pylon.html,Gallery 6,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029988.
+project-pylon-06.webp,project-pylon.html,Gallery 6 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-07.jpg,project-pylon.html,Gallery 7,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029989.
+project-pylon-07.webp,project-pylon.html,Gallery 7 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-pylon-08.jpg,project-pylon.html,Gallery 8,600,800,1200x1500,4/5,cover,center center,Project gallery pylon. Watermarked source 61029990.
+project-pylon-08.webp,project-pylon.html,Gallery 8 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-ningdu-01.jpg,project-ningdu.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery ningdu. Watermarked source 61029993.
+project-ningdu-01.webp,project-ningdu.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-ningdu-02.jpg,project-ningdu.html,Gallery 2,600,800,1200x1500,4/5,cover,center center,Project gallery ningdu. Watermarked source 61029994.
+project-ningdu-02.webp,project-ningdu.html,Gallery 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-ningdu-03.jpg,project-ningdu.html,Gallery 3,600,800,1200x1500,4/5,cover,center center,Project gallery ningdu. Watermarked source 61029995.
+project-ningdu-03.webp,project-ningdu.html,Gallery 3 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-nantong-01.jpg,project-nantong.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery nantong. Watermarked source 61029998.
+project-nantong-01.webp,project-nantong.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-nantong-02.jpg,project-nantong.html,Gallery 2,600,800,1200x1500,4/5,cover,center center,Project gallery nantong. Watermarked source 61029997.
+project-nantong-02.webp,project-nantong.html,Gallery 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xishui-01.jpg,project-xishui.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery xishui. Watermarked source 61030006.
+project-xishui-01.webp,project-xishui.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xishui-02.jpg,project-xishui.html,Gallery 2,600,800,1200x1500,4/5,cover,center center,Project gallery xishui. Watermarked source 61030005.
+project-xishui-02.webp,project-xishui.html,Gallery 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-01.jpg,project-jiande-ribbon.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030008.
+project-jiande-ribbon-01.webp,project-jiande-ribbon.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-02.jpg,project-jiande-ribbon.html,Gallery 2,600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030009.
+project-jiande-ribbon-02.webp,project-jiande-ribbon.html,Gallery 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-ribbon-03.jpg,project-jiande-ribbon.html,Gallery 3,600,800,1200x1500,4/5,cover,center center,Project gallery jiande-ribbon. Watermarked source 61030010.
+project-jiande-ribbon-03.webp,project-jiande-ribbon.html,Gallery 3 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-01.jpg,project-jiande-teardrop.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030012.
+project-jiande-teardrop-01.webp,project-jiande-teardrop.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-jiande-teardrop-02.jpg,project-jiande-teardrop.html,Gallery 2,600,800,1200x1500,4/5,cover,center center,Project gallery jiande-teardrop. Watermarked source 61030011.
+project-jiande-teardrop-02.webp,project-jiande-teardrop.html,Gallery 2 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-baotou-01.jpg,project-baotou.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery baotou. Watermarked source 61030025.
+project-baotou-01.webp,project-baotou.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-xiyu-01.jpg,project-xiyu.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery xiyu. Watermarked source 61030021.
+project-xiyu-01.webp,project-xiyu.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+project-huimin-01.jpg,project-huimin.html,Gallery 1,600,800,1200x1500,4/5,cover,center center,Project gallery huimin. Watermarked source 61030018.
+project-huimin-01.webp,project-huimin.html,Gallery 1 (webp),600,800,1200x1500,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+about-workshop-frame.jpg,about.html,Workshop frame,600,800,1600x2000,4/5,cover,center center,"About page, process photo."
+about-workshop-frame.webp,about.html,Workshop frame (webp),600,800,1600x2000,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+about-fitup-teardrop.jpg,about.html,Fit-up in the workshop,600,800,1600x2000,4/5,cover,center center,"About page, process photo."
+about-fitup-teardrop.webp,about.html,Fit-up in the workshop (webp),600,800,1600x2000,4/5,cover,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+about-workshop-people.jpg,about.html,Workshop floor,600,800,1600x2000,4/5,cover,center 40%,About page. Same source frame as story-workshop; separate file so each slot can be replaced.
+about-workshop-people.webp,about.html,Workshop floor (webp),600,800,1600x2000,4/5,cover,center 40%,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+wechat-qr.jpg,quote.html,WeChat QR,686,686,800x800,1/1,contain,center center,TODO: confirm this QR code is still the one the company uses.
+wechat-qr.webp,quote.html,WeChat QR (webp),686,686,800x800,1/1,contain,center center,"Derived from the jpg. After you replace the jpg, run python3 scripts/webp.py."
+logo.png,about.html and every page header (hidden until --logo-display is block),"Logo slot, CSS variable --logo-image",1395,740,1400x740,2/1,contain,left center,Single logo file. Overwrite images/logo.png only. There is no webp sibling. Current theme hides it in the header and shows it on the about page.
+PENDING,category-architectural.html,Category image,,,1600x1200,4/3,cover,center center,TODO: no photograph. Architectural stone is pending confirmation. Do not reuse an unrelated sculpture.
+PENDING,category-religious.html,Category image,,,1600x1200,4/3,cover,center center,TODO: no photograph. Religious and figure statues are pending confirmation.
+PENDING,index.html,Architectural Stone category tile,,,1600x1200,4/3,cover,center center,TODO: home tile is a designed placeholder until a real photo exists.
+PENDING,index.html,Religious and Figure Statues category tile,,,1600x1200,4/3,cover,center center,TODO: home tile is a designed placeholder until a real photo exists.
+PENDING,category-garden.html,Garden fountain photograph,,,1600x1200,4/3,cover,center center,TODO: copy mentions a garden fountain. No fountain photograph is on file.
+PENDING,category-garden.html,Stone lion statue photograph,,,1200x1500,4/5,cover,center center,TODO: copy mentions a stone lion statue. No stone lion photograph is on file.
+PENDING,wholesale.html,Downloadable catalogue,,,,,,,TODO: catalogue file not supplied. The page does not pretend to offer a download.
