@@ -1,0 +1,166 @@
+/* AI chat widget mockup — visitor side only. Uses the site's v2 tokens from css/theme.css */
+.jy-launch,.jy-chat,.jy-launch *,.jy-chat *{box-sizing:border-box}
+.jy-launch,.jy-chat{font-family:var(--f-sans);color:var(--ink);-webkit-font-smoothing:antialiased}
+.jy-launch button,.jy-chat button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.jy-launch svg,.jy-chat svg{display:block}
+
+/* ---------- launcher ---------- */
+.jy-launch{position:fixed;right:32px;bottom:84px;z-index:60;display:flex;align-items:center;gap:12px;
+  height:56px;padding:0 22px 0 9px;border-radius:var(--r-pill);
+  background-color:var(--marble);background-image:var(--grain-stone);background-size:320px;
+  box-shadow:0 0 0 1px rgba(27,25,22,.28),0 18px 36px -16px rgba(27,25,22,.55),0 2px 6px rgba(27,25,22,.12)}
+.jy-launch::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:var(--chrome);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.0;pointer-events:none}
+.jy-launch .seal{width:30px;height:38px;font-size:14px}
+.jy-launch .jy-t{display:flex;flex-direction:column;gap:3px;text-align:left}
+.jy-launch .jy-t b{font:500 15px/1 var(--f-sans);letter-spacing:.01em;white-space:nowrap}
+.jy-launch .jy-t small{font:400 11.5px/1 var(--f-sans);color:var(--ink-2);white-space:nowrap}
+html[lang=zh] .jy-launch .jy-t b{letter-spacing:.08em}
+
+/* ---------- panel ---------- */
+.jy-chat{position:fixed;right:32px;bottom:32px;z-index:60;width:400px;height:700px;max-height:calc(100vh - 96px);
+  display:flex;flex-direction:column;overflow:hidden;border-radius:4px;
+  background-color:var(--marble);background-image:var(--grain-stone);background-size:320px;
+  box-shadow:0 0 0 1px rgba(27,25,22,.22),0 40px 80px -30px rgba(27,25,22,.6),0 4px 14px rgba(27,25,22,.14)}
+.jy-hd{position:relative;flex:none;display:flex;align-items:center;gap:12px;padding:14px 14px 14px 16px;
+  background-color:var(--ink);background-image:var(--grain-stone);background-size:320px;color:var(--marble)}
+.jy-hd::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--chrome);opacity:.85}
+.jy-hd .seal{width:30px;height:38px;font-size:14px}
+.jy-hd .jy-tt{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.jy-hd .jy-tt b{font:500 21px/1 var(--f-serif);letter-spacing:.005em}
+html[lang=zh] .jy-hd .jy-tt b{font-size:18px;letter-spacing:.06em}
+.jy-hd .jy-tt small{display:flex;align-items:center;gap:6px;font:400 12px/1 var(--f-sans);color:rgba(243,239,231,.72)}
+.jy-hd .jy-dot{width:6px;height:6px;border-radius:50%;background:#7FB08A;box-shadow:0 0 0 2px rgba(127,176,138,.25)}
+.jy-hd .jy-x{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:var(--marble);box-shadow:inset 0 0 0 1px rgba(243,239,231,.28)}
+
+.jy-bd{flex:1;min-height:0;overflow:hidden;padding:18px 16px 12px;display:flex;flex-direction:column;gap:14px}
+.jy-bd.end{justify-content:flex-end}
+
+.jy-row{display:flex;gap:10px;align-items:flex-start}
+.jy-row.me{justify-content:flex-end}
+.jy-av{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--vermilion);color:#fff;
+  font:900 12px/1 var(--f-cjk-serif);box-shadow:inset 0 0 0 1px var(--vermilion-deep);margin-top:2px}
+.jy-msg{max-width:292px;padding:11px 14px;font:400 14.5px/1.5 var(--f-sans);border-radius:14px}
+.jy-row.ai .jy-msg{background:#FBFAF6;color:var(--ink);border-top-left-radius:4px;box-shadow:0 0 0 1px rgba(27,25,22,.10),0 1px 2px rgba(27,25,22,.05)}
+.jy-row.me .jy-msg{background:var(--ink);color:var(--marble);border-bottom-right-radius:4px}
+.jy-msg p{margin:0}
+.jy-msg p+p{margin-top:8px}
+.jy-msg ol{margin:8px 0 0;padding:0;list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:5px}
+.jy-msg ol li{counter-increment:s;display:flex;gap:8px;align-items:baseline}
+.jy-msg ol li::before{content:counter(s);flex:none;width:17px;height:17px;border-radius:50%;display:inline-grid;place-items:center;
+  font:500 10.5px/1 var(--f-mono);color:var(--vermilion-deep);box-shadow:inset 0 0 0 1px rgba(194,59,34,.45);transform:translateY(-1px)}
+html[lang=zh] .jy-msg{line-height:1.65}
+
+/* greeting */
+.jy-hello{padding:6px 4px 2px}
+.jy-hello .jy-k{font:500 11.5px/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--vermilion-deep);margin:0 0 10px}
+html[lang=zh] .jy-hello .jy-k{font-family:var(--f-sans);letter-spacing:.2em}
+.jy-hello h2{margin:0 0 10px;font:500 34px/1.02 var(--f-serif);letter-spacing:-.005em;color:var(--ink)}
+html[lang=zh] .jy-hello h2{font-size:28px;line-height:1.25;letter-spacing:.02em}
+.jy-hello p{margin:0;font:400 14.5px/1.55 var(--f-sans);color:var(--ink-2)}
+.jy-sugg{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.jy-sugg .jy-lbl{font:500 12px/1 var(--f-sans);color:var(--ink-3);margin:2px 2px 2px}
+.jy-chip{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 14px;border-radius:3px;
+  background:rgba(255,255,255,.55);box-shadow:inset 0 0 0 1px rgba(27,25,22,.16);font:500 14.5px/1.3 var(--f-sans);color:var(--ink)}
+.jy-chip .jy-ci{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--marble-deep);color:var(--ink)}
+.jy-chip .jy-ct{flex:1}
+.jy-chip .jy-ca{flex:none;color:var(--ink-3)}
+.jy-chip.pri .jy-ci{background:var(--vermilion);color:#fff}
+
+/* action under assistant message */
+.jy-act{margin:8px 0 0 38px;display:flex;gap:8px;flex-wrap:wrap}
+.jy-btn{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 18px;border-radius:var(--r-pill);font:500 14px/1 var(--f-sans);white-space:nowrap}
+.jy-btn.ink{background:var(--ink);color:var(--marble)}
+.jy-btn.line{box-shadow:inset 0 0 0 1px var(--line-stone);color:var(--ink)}
+.jy-btn .seal{width:18px;height:23px;font-size:8.5px}
+
+/* lead card */
+.jy-lead{margin-left:38px;background:#FBFAF6;border-radius:4px;padding:16px 16px 14px;box-shadow:0 0 0 1px rgba(27,25,22,.14),0 10px 24px -18px rgba(27,25,22,.5)}
+.jy-lead h3{margin:0 0 4px;font:500 22px/1.1 var(--f-serif);color:var(--ink)}
+html[lang=zh] .jy-lead h3{font-size:19px}
+.jy-lead .jy-sub{margin:0 0 6px;font:400 13px/1.45 var(--f-sans);color:var(--ink-2)}
+.jy-f{position:relative;padding-top:16px;margin-top:6px}
+.jy-f label{position:absolute;left:1px;top:0;font:600 11.5px/1 var(--f-sans);color:var(--ink-2);letter-spacing:.01em}
+.jy-f .jy-v{display:block;min-height:34px;padding:6px 1px 7px;font:400 15px/1.4 var(--f-sans);color:var(--ink);box-shadow:0 1px 0 var(--line-stone)}
+.jy-f .jy-v.jy-ph{color:var(--ink-3)}
+.jy-f .jy-v.multi{min-height:52px}
+.jy-f .jy-hint{display:block;margin-top:5px;font:400 11.5px/1.3 var(--f-sans);color:var(--ink-3)}
+.jy-f .jy-auto{position:absolute;right:0;top:0;font:500 11px/1 var(--f-sans);color:var(--vermilion-deep);display:flex;align-items:center;gap:4px}
+.jy-lead .jy-sendbtn{margin-top:16px;width:100%;height:46px;border-radius:var(--r-pill);display:flex;align-items:center;justify-content:center;gap:10px;
+  background-color:var(--ink);background-image:var(--grain-stone);background-size:320px;color:var(--marble);font:600 16px/1 var(--f-serif);letter-spacing:.02em}
+.jy-lead .jy-priv{margin:9px 0 0;font:400 11.5px/1.4 var(--f-sans);color:var(--ink-3);text-align:center}
+
+/* sent */
+.jy-sent{margin-left:38px;background:#FBFAF6;border-radius:4px;padding:18px 16px 16px;text-align:center;box-shadow:0 0 0 1px rgba(27,25,22,.14)}
+.jy-sent .seal{width:40px;height:50px;font-size:19px;margin:0 auto 10px;transform:rotate(-4deg)}
+.jy-sent h3{margin:0 0 6px;font:500 24px/1.1 var(--f-serif)}
+.jy-sent p{margin:0;font:400 13.5px/1.5 var(--f-sans);color:var(--ink-2)}
+.jy-sent .jy-sum{margin:12px 0 0;text-align:left;padding:10px 12px;background:var(--marble);border-radius:3px;box-shadow:inset 0 0 0 1px rgba(27,25,22,.10)}
+.jy-sent .jy-sum div{display:grid;grid-template-columns:78px 1fr;gap:8px;font:400 12.5px/1.45 var(--f-sans);padding:3px 0}
+.jy-sent .jy-sum dt,.jy-sent .jy-sum span.jy-k{color:var(--ink-3)}
+.jy-reach{margin:12px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.jy-reach a{display:flex;flex-direction:column;gap:3px;padding:9px 10px;border-radius:3px;text-decoration:none;color:var(--ink);box-shadow:inset 0 0 0 1px rgba(27,25,22,.2);text-align:left}
+.jy-reach a small{font:500 11px/1 var(--f-sans);color:var(--ink-3)}
+.jy-reach a b{font:500 12.5px/1.2 var(--f-sans);white-space:nowrap}
+
+/* composer */
+.jy-cp{flex:none;padding:10px 12px 10px;border-top:1px solid rgba(27,25,22,.14);background:rgba(243,239,231,.9)}
+.jy-in{display:flex;align-items:center;gap:6px;height:48px;padding:0 5px 0 6px;border-radius:var(--r-pill);background:#fff;box-shadow:inset 0 0 0 1px rgba(27,25,22,.18)}
+.jy-in .jy-att{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:var(--ink-2)}
+.jy-in .jy-ph{flex:1;font:400 14.5px/1 var(--f-sans);color:var(--ink-3);white-space:nowrap;overflow:hidden}
+.jy-in .jy-snd{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--marble)}
+.jy-note{margin:8px 4px 0;font:400 11px/1.35 var(--f-sans);color:var(--ink-3);text-align:center}
+
+/* ---------- mobile ---------- */
+@media (max-width:760px){
+  .jy-launch{right:16px;bottom:20px;height:52px;padding:0 18px 0 8px;gap:10px}
+  .jy-launch .seal{width:28px;height:35px;font-size:13px}
+  .jy-chat{inset:0;width:auto;height:auto;max-height:none;border-radius:0;box-shadow:none}
+  .jy-hd{padding:12px 12px 12px 16px;padding-top:calc(12px + env(safe-area-inset-top))}
+  .jy-bd{padding:16px 14px 12px}
+  .jy-msg{max-width:286px}
+  .jy-lead,.jy-sent{margin-left:0}
+  .jy-act{margin-left:38px}
+}
+
+/* v2 refinements */
+.jy-auto{position:static;margin-left:8px;font-weight:500}
+.jy-f label{display:flex;align-items:center}
+.jy-direct{margin-top:auto;padding-top:14px;border-top:1px solid rgba(27,25,22,.14)}
+.jy-direct .jy-lbl{display:block;margin:0 2px 8px}
+.jy-direct .jy-reach{margin:0}
+.jy-reach a b{font-size:13.5px}
+.jy-or{margin:14px 0 0 !important;font-size:12px !important;color:var(--ink-3) !important}
+.jy-or + .jy-reach{margin-top:8px}
+.jy-sent .jy-reach{grid-template-columns:1fr 1fr}
+@media (min-width:761px){
+  .jy-chat{top:84px;bottom:24px;height:auto;max-height:none}
+}
+
+/* final QA fixes */
+.jy-f .jy-auto{position:static;margin-left:8px;font-weight:500;white-space:nowrap}
+.jy-f label{flex-wrap:wrap;gap:2px 0}
+@media (min-width:761px){
+  .jy-launch{bottom:80px;height:48px}
+  .jy-launch .seal{width:26px;height:33px;font-size:12px}
+}
+@media (min-width:761px){
+  .jy-chat{top:72px}
+  .jy-lead{padding:13px 16px 11px}
+  .jy-f{padding-top:14px;margin-top:4px}
+  .jy-f .jy-v{min-height:31px;padding:5px 1px 5px}
+  .jy-f .jy-v.multi{min-height:48px}
+  .jy-lead .jy-sendbtn{margin-top:10px;height:44px}
+}
+
+/* Phase 1: attachment omitted — upload is not wired. Do not show a fake control. */
+.jy-in .jy-att{display:none !important}
+
+/* Ensure greeting body is visible when top/bottom pin the panel */
+@media (min-width:761px){
+  .jy-chat{display:flex;flex-direction:column;height:auto;min-height:520px;}
+  .jy-bd{flex:1 1 auto;min-height:280px;overflow:auto;}
+}
+
+/* Review fix: display:flex must not override the hidden attribute */
+.jy-chat[hidden],.jy-launch[hidden]{display:none !important}
